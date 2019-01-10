@@ -3,7 +3,9 @@
 Scroll is a blogging web application, built for users to be able to post/repost content, like, comment, and discover other posts. This app was built to better understand how to implement a larger scale web-app using MEAN. 
 
 <br>
+
 ***
+
 <br>
 
 ![](https://i.imgur.com/AR6XX4f.png)
