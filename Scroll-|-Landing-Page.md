@@ -1,6 +1,6 @@
-# Scroll | Landing Page
+## About Landing Page
 
-### The landing page provides an introduction to users about Scroll, it provides a JQuery enabled scrolling function when the user clicks on the double arrows at the bottom of the page. 
+The landing page provides an introduction to users about Scroll, it provides a JQuery enabled scrolling function when the user clicks on the double arrows at the bottom of the page. 
 
 ## Components
 The landing page is maintained in the 'Home Component', and integrated within the main 'App Component' through the <router-outlet> in the AppRoutingModule.
