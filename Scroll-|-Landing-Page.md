@@ -2,11 +2,11 @@
 
 The landing page provides an introduction to users about Scroll, it provides a JQuery enabled scrolling function when the user clicks on the double arrows at the bottom of the page. 
 
-## Components
+### Components
 The landing page is maintained in the 'Home Component', and integrated within the main 'App Component' through the <router-outlet> in the AppRoutingModule.
 Routing for the Landing page 
 
-## JQuery
+### JQuery
 Jquery has been integrated with angular in order to achieve this function. If you would like to learn more about integrating JQuery with [this article by Shwarna Kishore](https://medium.com/@swarnakishore/how-to-include-and-use-jquery-in-angular-cli-project-592e0fe63176) can point you in the right direction.
 
 The user clicks on the arrow and the page scrolls down to the next view. 
